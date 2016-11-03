@@ -12,7 +12,7 @@
 
 Name:           libproxy
 Version:        0.4.11
-Release:        8%{?svn}%{?dist}
+Release:        10%{?svn}%{?dist}
 Summary:        A library handling all the details of proxy configuration
 
 Group:          System Environment/Libraries
@@ -273,6 +273,9 @@ make test
 
 
 %changelog
+* Tue Jul 12 2016 Dan Winship <danw@redhat.com> - 0.4.11-10
+- Rebuild for mozjs soname bump (#1353447)
+
 * Fri Mar 20 2015 Dan Winship <danw@redhat.com> - 0.4.11-8
 - Fix pacrunner crash (#1201658)
 
